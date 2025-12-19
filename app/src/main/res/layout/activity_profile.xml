@@ -233,6 +233,21 @@
                 </LinearLayout>
             </androidx.cardview.widget.CardView>
 
+            <!-- Tombol Logout -->
+            <Button
+                android:id="@+id/btn_logout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="@color/error"
+                android:drawableStart="@android:drawable/ic_lock_power_off"
+                android:drawablePadding="8dp"
+                android:drawableTint="@color/white"
+                android:text="Keluar"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="14sp" />
+
             <!-- Maskot -->
             <ImageView
                 android:id="@+id/iv_mascot"

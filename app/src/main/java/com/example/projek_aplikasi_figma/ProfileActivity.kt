@@ -161,6 +161,37 @@ class ProfileActivity : AppCompatActivity() {
         tvEditProfile.setOnClickListener {
             startActivity(Intent(this, EditProfileActivity::class.java))
         }
+
+        // Tombol Logout
+        findViewById<Button>(R.id.btn_logout).setOnClickListener {
+            showLogoutConfirmation()
+        }
+    }
+
+    private fun showLogoutConfirmation() {
+        AlertDialog.Builder(this)
+            .setTitle("Keluar")
+            .setMessage("Apakah kamu yakin ingin keluar? Semua data profilmu akan dihapus.")
+            .setIcon(android.R.drawable.ic_dialog_alert)
+            .setPositiveButton("Ya, Keluar") { _, _ ->
+                performLogout()
+            }
+            .setNegativeButton("Batal", null)
+            .show()
+    }
+
+    private fun performLogout() {
+        // Hapus semua data dari SharedPreferences
+        sharedPrefs.edit().clear().apply()
+
+        // Tampilkan pesan
+        Toast.makeText(this, "Berhasil keluar!", Toast.LENGTH_SHORT).show()
+
+        // Kembali ke halaman login/daftar
+        val intent = Intent(this, MainActivity::class.java)
+        intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+        startActivity(intent)
+        finish()
     }
 
     private fun showPhotoPreviewDialog() {
