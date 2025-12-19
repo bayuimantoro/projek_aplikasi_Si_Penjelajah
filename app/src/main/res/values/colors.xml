@@ -1,17 +1,73 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="textColor">#FF000000</color>
-    <color name="backgroundColor">#E0F7FA</color>
-    <color name="primaryColor">#0000FF</color>
-    <color name="buttonTextColor">#FFFFFFFF</color>
-    <color name="inputFieldBackgroundColor">#FFFFFFFF</color>
-    <color name="borderColor">#FFFFFFFF</color>
-    <color name="inputTextColor">#FF000000</color> <!-- Black for input text -->
-    <color name="white">#FFFFFFFF</color>
-    <color name="black">#FF000000</color>
-    <color name="green">#FF00FF00</color>
-    <color name="red">#FFFF0000</color>
+    <!-- Primary Colors -->
+    <color name="primary">#10B981</color>
+    <color name="primary_dark">#059669</color>
+    <color name="primary_light">#34D399</color>
+    <color name="primary_variant">#0D9488</color>
+
+    <!-- Secondary/Accent Colors -->
+    <color name="secondary">#6B46C1</color>
+    <color name="secondary_light">#8B5CF6</color>
+    <color name="secondary_dark">#5B21B6</color>
+
+    <!-- Background Colors -->
+    <color name="backgroundColor">#F0FDF4</color>
+    <color name="backgroundSecondary">#ECFDF5</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="surfaceColor">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="textColor">#1F2937</color>
+    <color name="textPrimary">#111827</color>
+    <color name="textSecondary">#4B5563</color>
+    <color name="textHint">#9CA3AF</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+
+    <!-- Button Colors -->
+    <color name="buttonTextColor">#FFFFFF</color>
+    <color name="blue_button">#2563EB</color>
+    <color name="blue_button_dark">#1D4ED8</color>
+
+    <!-- Input Field Colors -->
+    <color name="inputFieldBackgroundColor">#FFFFFF</color>
+    <color name="inputTextColor">#1F2937</color>
+    <color name="borderColor">#D1D5DB</color>
+    <color name="borderFocused">#10B981</color>
+
+    <!-- Status Colors -->
+    <color name="success">#22C55E</color>
+    <color name="success_light">#86EFAC</color>
+    <color name="error">#EF4444</color>
+    <color name="error_light">#FCA5A5</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_light">#FCD34D</color>
+
+    <!-- Quiz Colors -->
+    <color name="correct_answer">#22C55E</color>
+    <color name="wrong_answer">#EF4444</color>
+    <color name="option_default">#F3F4F6</color>
+    <color name="option_selected">#DBEAFE</color>
+
+    <!-- Legacy Colors (for compatibility) -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="green">#22C55E</color>
+    <color name="red">#EF4444</color>
     <color name="purple_primary">#6B46C1</color>
     <color name="gray">#6B7280</color>
-    <color name="blue_button">#2563EB</color>
+    <color name="primaryColor">#10B981</color>
+
+    <!-- Gradient Colors (Light Mode) -->
+    <color name="gradient_start">#2DD4BF</color>
+    <color name="gradient_end">#10B981</color>
+
+    <!-- Navigation Colors -->
+    <color name="nav_active">#10B981</color>
+    <color name="nav_inactive">#9CA3AF</color>
+    <color name="nav_background">#FFFFFF</color>
+
+    <!-- Divider and Shadow -->
+    <color name="divider">#E5E7EB</color>
+    <color name="shadow">#1F000000</color>
 </resources>

@@ -217,9 +217,8 @@ class MateriActivity : AppCompatActivity(), View.OnClickListener {
                     true
                 }
                 R.id.navigation_profil -> {
-                    // Ganti dengan ProfilActivity jika sudah ada
-                    // startActivity(Intent(this, ProfilActivity::class.java))
-                    // finish()
+                    startActivity(Intent(this, ProfileActivity::class.java))
+                    finish()
                     true
                 }
                 else -> false

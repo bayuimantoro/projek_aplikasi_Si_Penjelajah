@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background lingkaran -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/cardBackground" />
+        </shape>
+    </item>
+    <!-- Ikon orang dengan tanda + -->
+    <item
+        android:top="24dp"
+        android:bottom="24dp"
+        android:left="24dp"
+        android:right="24dp">
+        <vector
+            android:width="72dp"
+            android:height="72dp"
+            android:viewportWidth="24"
+            android:viewportHeight="24">
+            <path
+                android:fillColor="@color/textHint"
+                android:pathData="M15,14c2.67,0 8,1.33 8,4v2H7v-2c0,-2.67 5.33,-4 8,-4M15,12A4,4 0,0 1 11,8A4,4 0,0 1 15,4A4,4 0,0 1 19,8A4,4 0,0 1 15,12M5,9.5V7H3V5.5H5V3.5H6.5V5.5H8.5V7H6.5V9.5H5Z" />
+        </vector>
+    </item>
+</layer-list>

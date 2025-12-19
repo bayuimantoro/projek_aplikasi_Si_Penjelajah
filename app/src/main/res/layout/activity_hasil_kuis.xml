@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/primaryColor"
+    android:background="@color/primary"
     tools:context=".HasilKuisActivity">
 
 
@@ -48,6 +48,7 @@
         android:layout_marginTop="8dp"
         android:layout_marginEnd="24dp"
         android:layout_marginBottom="24dp"
+        app:cardBackgroundColor="@color/cardBackground"
         app:cardCornerRadius="24dp"
         app:cardElevation="8dp">
 
@@ -64,7 +65,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Hasil Kuis Kota"
-                android:textColor="@color/black"
+                android:textColor="@color/textPrimary"
                 android:textSize="22sp"
                 android:textStyle="bold" />
 
@@ -74,7 +75,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"
                 android:text="Nilai Kamu"
-                android:textColor="@color/black"
+                android:textColor="@color/textPrimary"
                 android:textSize="18sp"
                 android:textStyle="bold" />
 
@@ -85,7 +86,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:text="0"
-                android:textColor="@color/black"
+                android:textColor="@color/primary"
                 android:textSize="48sp"
                 android:textStyle="bold" />
 
@@ -97,7 +98,7 @@
                 android:layout_marginTop="16dp"
                 android:gravity="center"
                 android:text="Keren banget! Kamu berhasil menebak sebagian besar dengan benar. Terus jelajahi kota-kota Indonesia bareng Si Penjelajah ya!"
-                android:textColor="@color/black"
+                android:textColor="@color/textSecondary"
                 android:textSize="14sp" />
 
             <!-- Statistik Jawaban -->
@@ -127,7 +128,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginStart="8dp"
                         android:text="Jawaban Benar: 0"
-                        android:textColor="@color/black"
+                        android:textColor="@color/success"
                         android:textSize="16sp" />
                 </LinearLayout>
 
@@ -151,7 +152,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginStart="8dp"
                         android:text="Jawaban Salah: 0"
-                        android:textColor="@color/black"
+                        android:textColor="@color/error"
                         android:textSize="16sp" />
                 </LinearLayout>
             </LinearLayout>
@@ -177,7 +178,7 @@
         android:layout_marginStart="24dp"
         android:layout_marginTop="16dp"
         android:layout_marginEnd="24dp"
-        android:backgroundTint="#4CAF50"
+        android:backgroundTint="@color/success"
         android:text="Main Lagi"
         android:textColor="@android:color/white"
         android:textSize="16sp"
@@ -193,7 +194,7 @@
         android:layout_marginTop="8dp"
         android:layout_marginEnd="24dp"
         android:layout_marginBottom="24dp"
-        android:backgroundTint="#FF9800"
+        android:backgroundTint="@color/warning"
         android:text="Kembali ke Beranda"
         android:textColor="@android:color/white"
         android:textSize="16sp"

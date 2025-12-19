@@ -16,6 +16,10 @@ class HasilKuisActivity : AppCompatActivity() {
     private lateinit var btnPlayAgain: Button
     private lateinit var btnHome: Button
 
+    private val sharedPrefs by lazy {
+        getSharedPreferences("UserProfile", MODE_PRIVATE)
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_hasil_kuis)
@@ -35,11 +39,31 @@ class HasilKuisActivity : AppCompatActivity() {
         val wrongAnswers = intent.getIntExtra("WRONG_ANSWERS", 0)
         val totalQuestions = intent.getIntExtra("TOTAL_QUESTIONS", 15)
 
+        // Simpan poin ke profil
+        updateUserProfile(score)
+
         // Tampilkan hasil
         displayResults(score, correctAnswers, wrongAnswers, totalQuestions)
 
         // Setup button listeners
         setupButtonListeners()
+    }
+
+    private fun updateUserProfile(score: Int) {
+        // Tambahkan poin ke total poin yang sudah ada
+        val currentPoints = sharedPrefs.getInt("total_points", 0)
+        val newTotalPoints = currentPoints + score
+
+        // Tambahkan jumlah kuis yang sudah diselesaikan
+        val currentQuizCount = sharedPrefs.getInt("total_quiz", 0)
+        val newQuizCount = currentQuizCount + 1
+
+        // Simpan ke SharedPreferences
+        sharedPrefs.edit().apply {
+            putInt("total_points", newTotalPoints)
+            putInt("total_quiz", newQuizCount)
+            apply()
+        }
     }
 
     private fun displayResults(score: Int, correctAnswers: Int, wrongAnswers: Int, totalQuestions: Int) {
@@ -91,3 +115,4 @@ class HasilKuisActivity : AppCompatActivity() {
         navigateToHome()
     }
 }
+

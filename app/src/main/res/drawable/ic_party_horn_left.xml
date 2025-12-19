@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Party Horn Body -->
+    <path
+        android:pathData="M4,20 L12,8 L14,10 L6,22 Z"
+        android:fillColor="#FF9800"/>
+    <!-- Horn Tip -->
+    <path
+        android:pathData="M12,8 L16,4 L18,6 L14,10 Z"
+        android:fillColor="#FFC107"/>
+    <!-- Stripes -->
+    <path
+        android:pathData="M6,18 L8,15"
+        android:strokeColor="#E65100"
+        android:strokeWidth="1"/>
+    <path
+        android:pathData="M7,16 L9,13"
+        android:strokeColor="#E65100"
+        android:strokeWidth="1"/>
+    <!-- Confetti burst -->
+    <path
+        android:pathData="M17,5 L19,3"
+        android:strokeColor="#E91E63"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M18,7 L21,6"
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M16,3 L17,1"
+        android:strokeColor="#2196F3"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M19,4 L22,3"
+        android:strokeColor="#FFEB3B"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+</vector>

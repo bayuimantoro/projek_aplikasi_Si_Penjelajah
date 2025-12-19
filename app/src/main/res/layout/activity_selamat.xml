@@ -3,7 +3,45 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/bg_gradient_green">
+    android:background="@drawable/bg_gradient_green"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Confetti Container -->
+    <FrameLayout
+        android:id="@+id/confetti_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Party Horn Left -->
+    <ImageView
+        android:id="@+id/iv_party_horn_left"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="48dp"
+        android:src="@drawable/ic_party_horn_left"
+        android:contentDescription="Terompet Kiri"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Party Horn Right -->
+    <ImageView
+        android:id="@+id/iv_party_horn_right"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="48dp"
+        android:src="@drawable/ic_party_horn_right"
+        android:contentDescription="Terompet Kanan"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
     <!-- Card Ucapan -->
     <androidx.cardview.widget.CardView
@@ -12,6 +50,7 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="24dp"
         android:layout_marginEnd="24dp"
+        app:cardBackgroundColor="@color/cardBackground"
         app:cardCornerRadius="24dp"
         app:cardElevation="8dp"
         app:layout_constraintBottom_toTopOf="@+id/btn_lihat_hasil"
@@ -23,6 +62,7 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:background="@color/cardBackground"
             android:gravity="center"
             android:orientation="vertical"
             android:padding="32dp">
