@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="textColor">#FFFFFFFF</color>
+    <color name="backgroundColor">#FF212121</color>
+    <color name="primaryColor">#FFBB86FC</color>
+    <color name="buttonTextColor">#FF000000</color>
+    <color name="inputFieldBackgroundColor">#FF333333</color>
+    <color name="borderColor">#FFFFFFFF</color>
+    <color name="inputTextColor">#FFFFFFFF</color>
+</resources>

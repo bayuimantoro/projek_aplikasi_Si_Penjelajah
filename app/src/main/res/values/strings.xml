@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Si Penjelajah</string>
+    <string name="profile_title">Si Penjelajah</string>
+    <string name="name_label">Nama</string>
+    <string name="name_hint">nama_pengguna</string>
+    <string name="email_label">Email</string>
+    <string name="email_hint">email@contoh.com</string>
+    <string name="save_button">Simpan</string>
+
+    <string name="home_title">Si Penjelajah</string>
+    <string name="home_subtitle">Teman Belajar Indonesia</string>
+    <string name="points">Poin: 0</string>
+    <string name="welcome_message">Selamat Datang!</string>
+    <string name="welcome_subtitle">Ayo belajar mengenal kota dan Makanan di Indonesia bersama Si Penjelajah!</string>
+    <string name="quiz_title">Soal Kuis</string>
+    <string name="guess_the_city">Tebak Kota</string>
+    <string name="traditional_food">Makanan Khas</string>
+    <string name="quiz_quote">"Ayo tebak dengan benar dan lanjut menebak soal lainya"</string>
+    <string name="title_home">Beranda</string>
+    <string name="title_materi">Materi</string>
+    <string name="title_profil">Profil</string>
+    <string name="kuis_kota_title">Kuis Kota</string>
+    <string name="initial_score">0</string>
+    <string name="question_counter_placeholder">Soal 1/15</string>
+    <string name="question_rainy_city">Kota manakah yang dijuluki \'Kota Hujan\'?</string>
+    <string name="answer_bandung">Bandung</string>
+    <string name="answer_bogor">Bogor</string>
+    <string name="answer_surabaya">Surabaya</string>
+    <string name="answer_jakarta">Jakarta</string>
+    <string name="correct_answer_feedback">Jawaban Benar!</string>
+    <string name="explanation_bogor">Bogor dijuluki Kota Hujan karena curah hujannya yang tinggi sepanjang tahun.</string>
+    <string name="next_question">Soal Selanjutnya</string>
+    <string name="score_icon_description">Ikon Skor</string>
+    <string name="question_image_description">Gambar Pertanyaan</string>
+</resources>
