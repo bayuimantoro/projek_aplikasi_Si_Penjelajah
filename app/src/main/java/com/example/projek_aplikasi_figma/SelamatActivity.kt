@@ -2,7 +2,9 @@ package com.example.projek_aplikasi_figma
 
 import android.content.Intent
 import android.os.Bundle
+import android.view.animation.AnimationUtils
 import android.widget.Button
+import android.widget.ImageView
 import androidx.appcompat.app.AppCompatActivity
 
 class SelamatActivity : AppCompatActivity() {
@@ -18,6 +20,11 @@ class SelamatActivity : AppCompatActivity() {
         val totalQuestions = intent.getIntExtra("TOTAL_QUESTIONS", 0)
 
         val btnLihatHasil: Button = findViewById(R.id.btn_lihat_hasil)
+        val ivMascot: ImageView = findViewById(R.id.iv_mascot)
+        
+        // Mulai animasi bounce untuk maskot
+        val bounceAnimation = AnimationUtils.loadAnimation(this, R.anim.bounce_animation)
+        ivMascot.startAnimation(bounceAnimation)
         
         btnLihatHasil.setOnClickListener {
             // Arahkan ke halaman hasil kuis
